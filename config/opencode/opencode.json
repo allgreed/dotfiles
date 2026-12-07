@@ -34,6 +34,8 @@
       "python -m pytest": "allow",
       "python -m pytest *": "allow",
 
+      ",linear-my-issues": "allow",
+
       "ls *": "allow",
       "pwd": "allow",
       "date *": "allow",
@@ -41,6 +43,7 @@
       "lsof *": "allow",
       "command -v *": "allow",
       "bash -n *": "allow",
+
 
       "git status *": "allow",
       "git diff *": "allow",
@@ -127,7 +130,6 @@
       "just * --list*": "allow",
       "just * --help": "allow",
       "just --dry-run *": "allow",
-
 
       "kubectl config *": "allow",
       "kubectl cluster-info *": "allow",

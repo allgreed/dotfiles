@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+
+query='
+    query {
+        issues(filter: {
+            assignee: { isMe: { eq: true } }
+            state: { name: { eq: "In Progress" } }
+        }) {
+            nodes {
+                id
+                title
+                identifier
+            }
+        }
+    }
+'
+
+jq -n --arg query "$query" '{ query: $query }' |
+    curl --silent --show-error \
+        --header 'Content-Type: application/json' \
+        --header "Authorization: $LINEAR_RO_PR_HELPER_KEY" \
+        --data @- \
+        https://api.linear.app/graphql |
+    jq '.data.issues.nodes // []'

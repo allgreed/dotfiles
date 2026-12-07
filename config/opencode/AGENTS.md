@@ -9,3 +9,13 @@ Do not attach a comment to a resource, function, block, or section header when i
 ## One file per patch
 
 Unless the users explicitly says to edit in parallel edit ONLY ONE file at a time. Complete each file edit before beginning an edit to another file.
+
+## Tools
+
+### Linear
+When a request requires information from Linear:
+
+If it's about MY issues use command: `,linear-my-issues`,
+otherwise delegate the lookup to the `linear-reader` subagent.
+
+Do not attempt to retrieve Linear data directly.
